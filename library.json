@@ -5438,5 +5438,209 @@
     "poster": "covers/black-swan.jpg",
     "tmdbId": 44214,
     "runtime": 108
+  },
+  {
+    "id": "the-hunger-games-sunrise-on-the-reaping",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "type": "movie",
+    "status": "watched",
+    "year": 2026,
+    "genres": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "score": 8.4,
+    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "date": "2026-12-08",
+    "poster": "covers/the-hunger-games-sunrise-on-the-reaping.jpg",
+    "tmdbId": 1300968,
+    "runtime": 159
+  },
+  {
+    "id": "the-hunger-games-catching-fire",
+    "title": "The Hunger Games: Catching Fire",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2013,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Sci-Fi"
+    ],
+    "score": null,
+    "synopsis": "After surviving the Hunger Games, Katniss and Peeta struggle with the consequences of their victory as unrest spreads across Panem. Forced back into the spotlight, they become symbols of hope and resistance while the Capitol prepares a new and deadly challenge that will change the future of the nation forever.",
+    "date": "2026-12-08",
+    "poster": "covers/the-hunger-games-catching-fire.jpg",
+    "tmdbId": 101299,
+    "runtime": 146
+  },
+  {
+    "id": "the-hunger-games",
+    "title": "The Hunger Games",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2012,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "score": null,
+    "synopsis": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
+    "date": "2026-12-08",
+    "poster": "covers/the-hunger-games.jpg",
+    "tmdbId": 70160,
+    "runtime": 142
+  },
+  {
+    "id": "the-hunger-games-mockingjay-part-1",
+    "title": "The Hunger Games: Mockingjay - Part 1",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2014,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Thriller"
+    ],
+    "score": null,
+    "synopsis": "After surviving the Quarter Quell, Katniss finds herself in the hidden stronghold of District 13, where the rebellion against the Capitol is gaining momentum. Struggling with the weight of becoming the symbol of resistance, she must navigate fragile alliances while trying to protect those she loves. As propaganda battles rage and Panem moves closer to full-scale war, Katniss is forced to confront the true cost of revolution.",
+    "date": "2026-12-08",
+    "poster": "covers/the-hunger-games-mockingjay-part-1.jpg",
+    "tmdbId": 131631,
+    "runtime": 123
+  },
+  {
+    "id": "the-hunger-games-mockingjay-part-2",
+    "title": "The Hunger Games: Mockingjay - Part 2",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2015,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "score": null,
+    "synopsis": "As the war between the Capitol and the districts reaches its peak, Katniss Everdeen embarks on a perilous mission to liberate Panem and confront President Snow. Joined by a team of trusted allies, she navigates deadly traps, shifting loyalties, and the heavy cost of rebellion, determined to bring freedom to her people and end the Hunger Games once and for all.",
+    "date": "2026-12-08",
+    "poster": "covers/the-hunger-games-mockingjay-part-2.jpg",
+    "tmdbId": 131634,
+    "runtime": 137
+  },
+  {
+    "id": "batman-mr-freeze-subzero",
+    "title": "Batman & Mr. Freeze: SubZero",
+    "type": "movie",
+    "status": "towatch",
+    "year": 1998,
+    "genres": [
+      "Animation",
+      "Action",
+      "Crime"
+    ],
+    "score": null,
+    "synopsis": "When Mr. Freeze kidnaps Barbara Gordon, as an involuntary organ donor to save his dying wife, Batman and Robin must find her before the operation can begin.",
+    "date": "2026-12-08",
+    "poster": "covers/batman-mr-freeze-subzero.jpg",
+    "tmdbId": 15805,
+    "runtime": 67
+  },
+  {
+    "id": "batman-beyond-return-of-the-joker",
+    "title": "Batman Beyond: Return of the Joker",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2000,
+    "genres": [
+      "Animation",
+      "Action",
+      "Sci-Fi"
+    ],
+    "score": null,
+    "synopsis": "The Joker is back with a vengeance, and Neo-Gotham's Dark Knight, Terry McGinnis, needs answers as he stands alone to face the old Gotham's most infamous Clown Prince of Crime.",
+    "date": "2026-12-08",
+    "poster": "covers/batman-beyond-return-of-the-joker.jpg",
+    "tmdbId": 16234,
+    "runtime": 77
+  },
+  {
+    "id": "teen-titans-trouble-in-tokyo",
+    "title": "Teen Titans: Trouble in Tokyo",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2006,
+    "genres": [
+      "Animation",
+      "Action",
+      "Sci-Fi",
+      "TV Movie"
+    ],
+    "score": null,
+    "synopsis": "After a battle with a high-tech villain named, Saiko-Tek, the Teen Titans travel to the city of Tokyo where they find themselves embroiled in a conflict with an ancient enemy.",
+    "date": "2026-12-08",
+    "poster": "covers/teen-titans-trouble-in-tokyo.jpg",
+    "tmdbId": 16237,
+    "runtime": 75
+  },
+  {
+    "id": "batman-year-one",
+    "title": "Batman: Year One",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2011,
+    "genres": [
+      "Action",
+      "Animation",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "score": null,
+    "synopsis": "A wealthy playboy named Bruce Wayne and a Chicago cop named Jim Gordon both return to Gotham City where their lives unexpectedly intersect.",
+    "date": "2026-12-08",
+    "poster": "covers/batman-year-one.jpg",
+    "tmdbId": 69735,
+    "runtime": 64
+  },
+  {
+    "id": "batman-the-long-halloween-part-one",
+    "title": "Batman: The Long Halloween, Part One",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2021,
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Action",
+      "Crime"
+    ],
+    "score": null,
+    "synopsis": "Following a brutal series of murders taking place on Halloween, Thanksgiving, and Christmas, Gotham City's young vigilante known as the Batman sets out to pursue the mysterious serial killer alongside police officer James Gordon and district attorney Harvey Dent.",
+    "date": "2026-12-08",
+    "poster": "covers/batman-the-long-halloween-part-one.jpg",
+    "tmdbId": 736073,
+    "runtime": 86
+  },
+  {
+    "id": "batman-the-long-halloween-part-two",
+    "title": "Batman: The Long Halloween, Part Two",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2021,
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Action",
+      "Crime"
+    ],
+    "score": null,
+    "synopsis": "As Gotham City's young vigilante, the Batman, struggles to pursue a brutal serial killer, district attorney Harvey Dent gets caught in a feud involving the criminal family of the Falcones.",
+    "date": "2026-12-08",
+    "poster": "covers/batman-the-long-halloween-part-two.jpg",
+    "tmdbId": 736074,
+    "runtime": 88
   }
 ]
