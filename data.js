@@ -5645,5 +5645,145 @@ const LIBRARY = [
     "poster": "covers/batman-the-long-halloween-part-two.jpg",
     "tmdbId": 736074,
     "runtime": 88
+  },
+  {
+    "id": "the-wolverine",
+    "title": "The Wolverine",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2013,
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "score": null,
+    "synopsis": "Wolverine faces his ultimate nemesis - and tests of his physical, emotional, and mortal limits - in a life-changing voyage to modern-day Japan.",
+    "date": "2026-12-13",
+    "poster": "covers/the-wolverine.jpg",
+    "tmdbId": 76170,
+    "runtime": 126
+  },
+  {
+    "id": "the-revenant",
+    "title": "The Revenant",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2015,
+    "genres": [
+      "Western",
+      "Drama",
+      "Adventure"
+    ],
+    "score": null,
+    "synopsis": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
+    "date": "2026-12-13",
+    "poster": "covers/the-revenant.jpg",
+    "tmdbId": 281957,
+    "runtime": 157
+  },
+  {
+    "id": "boyhood",
+    "title": "Boyhood",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2014,
+    "genres": [
+      "Drama"
+    ],
+    "score": null,
+    "synopsis": "The film tells a story of a divorced couple trying to raise their young son. The story follows the boy for twelve years, from first grade at age 6 through 12th grade at age 17-18, and examines his relationship with his parents as he grows.",
+    "date": "2026-12-14",
+    "poster": "covers/boyhood.jpg",
+    "tmdbId": 85350,
+    "runtime": 165
+  },
+  {
+    "id": "gravity",
+    "title": "Gravity",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2013,
+    "genres": [
+      "Sci-Fi",
+      "Thriller",
+      "Drama"
+    ],
+    "score": null,
+    "synopsis": "Dr Ryan Stone, an engineer on her first space mission, and Matt Kowalski, an astronaut on his final expedition, have to survive in space after they are hit by debris while spacewalking.",
+    "date": "2026-12-14",
+    "poster": "covers/gravity.jpg",
+    "tmdbId": 49047,
+    "runtime": 91
+  },
+  {
+    "id": "citizen-kane",
+    "title": "Citizen Kane",
+    "type": "movie",
+    "status": "towatch",
+    "year": 1941,
+    "genres": [
+      "Mystery",
+      "Drama"
+    ],
+    "score": null,
+    "synopsis": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
+    "date": "2026-12-14",
+    "poster": "covers/citizen-kane.jpg",
+    "tmdbId": 15,
+    "runtime": 119
+  },
+  {
+    "id": "batman-knightfall-part-2-knightquest",
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2026,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "score": null,
+    "synopsis": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+    "date": "2026-12-14",
+    "poster": "covers/batman-knightfall-part-2-knightquest.jpg",
+    "tmdbId": 1389765,
+    "runtime": 76
+  },
+  {
+    "id": "batman-knightfall-part-1-knightfall",
+    "title": "Batman: Knightfall Part 1: Knightfall",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2026,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "score": null,
+    "synopsis": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+    "date": "2026-12-14",
+    "poster": "covers/batman-knightfall-part-1-knightfall.jpg",
+    "tmdbId": 1560520,
+    "runtime": 79
+  },
+  {
+    "id": "moonlight",
+    "title": "Moonlight",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2016,
+    "genres": [
+      "Drama"
+    ],
+    "score": null,
+    "synopsis": "The tender, heartbreaking story of a young man’s struggle to find himself, told across three defining chapters in his life as he experiences the ecstasy, pain, and beauty of falling in love, while grappling with his own sexuality.",
+    "date": "2026-12-14",
+    "poster": "covers/moonlight.jpg",
+    "tmdbId": 376867,
+    "runtime": 112
   }
 ];
