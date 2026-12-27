@@ -2716,16 +2716,16 @@ const LIBRARY = [
     "id": "the-martian",
     "title": "The Martian",
     "type": "movie",
-    "status": "towatch",
+    "status": "watched",
     "year": 2015,
     "genres": [
       "Sci-Fi",
       "Drama",
       "Adventure"
     ],
-    "score": null,
+    "score": 8.5,
     "synopsis": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive.",
-    "date": "2026-08-09",
+    "date": "2026-12-27",
     "poster": "covers/the-martian.jpg",
     "tmdbId": 286217,
     "runtime": 141
@@ -4622,7 +4622,7 @@ const LIBRARY = [
     "id": "hannibal",
     "title": "Hannibal",
     "type": "tv",
-    "status": "towatch",
+    "status": "watched",
     "year": 2013,
     "genres": [
       "Drama",
@@ -4630,11 +4630,18 @@ const LIBRARY = [
     ],
     "score": null,
     "synopsis": "Both a gift and a curse, Graham has the extraordinary ability to think like his prey—he sees what they see, feels what they feel. But while Graham is pursuing an especially troubling, cannibalistic murderer, Special Agent Jack Crawford teams him with a highly respected psychiatrist – a man with a taste for the criminal minded – Dr. Hannibal Lecter.",
-    "date": "2026-09-09",
+    "date": "2026-12-27",
     "poster": "covers/hannibal.jpg",
     "tmdbId": 40008,
     "episodeRuntime": 45,
-    "episodes": 39
+    "episodes": 39,
+    "seasons": [
+      {
+        "season": 1,
+        "score": 8.5,
+        "date": "2026-12-27"
+      }
+    ]
   },
   {
     "id": "chernobyl",
@@ -5785,5 +5792,116 @@ const LIBRARY = [
     "poster": "covers/moonlight.jpg",
     "tmdbId": 376867,
     "runtime": 112
+  },
+  {
+    "id": "sweet-strawberries",
+    "title": "Sweet Strawberries",
+    "type": "tv",
+    "status": "watched",
+    "year": 2023,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "score": null,
+    "synopsis": "When the school year starts at Barra Secondary school, a big artistic contest is launched to find the new talents of tomorrow. All students are excited, but a string of mysterious disappearances preceded by cyberbullying will disturb this cheerful excitement and divide the students. Everyone has something to hide, so everyone could be the next one to disappear...",
+    "date": "2026-12-27",
+    "poster": "covers/sweet-strawberries.jpg",
+    "tmdbId": 234520,
+    "episodeRuntime": 51,
+    "episodes": 60,
+    "seasons": [
+      {
+        "season": 3,
+        "score": 8.6,
+        "date": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "werwulf",
+    "title": "Werwulf",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2026,
+    "genres": [
+      "Horror"
+    ],
+    "score": null,
+    "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+    "date": "2026-12-27",
+    "poster": "covers/werwulf.jpg",
+    "tmdbId": 1421903,
+    "runtime": 121
+  },
+  {
+    "id": "hellboy",
+    "title": "Hellboy",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2004,
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "score": null,
+    "synopsis": "In the final days of World War II, the Nazis attempt to use black magic to aid their dying cause. The Allies raid the camp where the ceremony is taking place, but not before they summon a baby demon who is rescued by Allied forces and dubbed \"Hellboy\". Sixty years later, Hellboy serves the cause of good rather than evil as an agent in the Bureau of Paranormal Research & Defense, along with Abe Sapien - a merman with psychic powers, and Liz Sherman - a woman with pyrokinesis, protecting America against dark forces.",
+    "date": "2026-12-27",
+    "poster": "covers/hellboy.jpg",
+    "tmdbId": 1487,
+    "runtime": 122
+  },
+  {
+    "id": "hellboy-ii-the-golden-army",
+    "title": "Hellboy II: The Golden Army",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2008,
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "score": null,
+    "synopsis": "Hellboy, his pyrokinetic girlfriend, Liz, and aquatic empath, Abe Sapien, face their biggest battle when an underworld elven prince plans to reclaim Earth for his magical kindred. Tired of living in the shadow of humans, Prince Nuada tries to awaken an ancient force of killing machines, the all-powerful Golden Army, to clear the way for fantasy creatures to roam free. Only Hellboy can stop the dark prince and prevent humanity's annihilation.",
+    "date": "2026-12-27",
+    "poster": "covers/hellboy-ii-the-golden-army.jpg",
+    "tmdbId": 11253,
+    "runtime": 120
+  },
+  {
+    "id": "guillermo-del-toro-s-pinocchio",
+    "title": "Guillermo del Toro's Pinocchio",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2022,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "score": null,
+    "synopsis": "During the rise of fascism in Mussolini's Italy, a wooden boy brought magically to life struggles to live up to his father's expectations.",
+    "date": "2026-12-27",
+    "poster": "covers/guillermo-del-toro-s-pinocchio.jpg",
+    "tmdbId": 555604,
+    "runtime": 117
+  },
+  {
+    "id": "pacific-rim",
+    "title": "Pacific Rim",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2013,
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "score": null,
+    "synopsis": "Using massive piloted robots to combat the alien threat, Earth's survivors take the fight to the invading alien force lurking in the depths of the Pacific Ocean. Nearly defenseless in the face of the relentless enemy, the forces of mankind have no choice but to turn to two unlikely heroes who now stand as Earth's final hope against the mounting apocalypse.",
+    "date": "2026-12-27",
+    "poster": "covers/pacific-rim.jpg",
+    "tmdbId": 68726,
+    "runtime": 131
   }
 ];

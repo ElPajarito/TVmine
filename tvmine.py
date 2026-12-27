@@ -26,10 +26,25 @@ import argparse
 import datetime
 import json
 import re
+import socket
 import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+# TMDB publishes IPv6 addresses first. On a network where IPv6 is broken, urllib
+# waits the full timeout on each one (8 × 15s) before it tries IPv4. Use IPv4
+# addresses only, falling back to the full list if a host has no IPv4 address.
+_getaddrinfo = socket.getaddrinfo
+
+
+def _ipv4_first(host, port, family=0, *args, **kwargs):
+    results = _getaddrinfo(host, port, family, *args, **kwargs)
+    ipv4 = [r for r in results if r[0] == socket.AF_INET]
+    return ipv4 or results
+
+
+socket.getaddrinfo = _ipv4_first
 
 ROOT = Path(__file__).resolve().parent
 LIBRARY_PATH = ROOT / "library.json"
