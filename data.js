@@ -5903,5 +5903,40 @@ const LIBRARY = [
     "poster": "covers/pacific-rim.jpg",
     "tmdbId": 68726,
     "runtime": 131
+  },
+  {
+    "id": "x-men-origins-wolverine",
+    "title": "X-Men Origins: Wolverine",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2009,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Sci-Fi"
+    ],
+    "score": null,
+    "synopsis": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine.",
+    "date": "2026-12-27",
+    "poster": "covers/x-men-origins-wolverine.jpg",
+    "tmdbId": 2080,
+    "runtime": 107
+  },
+  {
+    "id": "the-fanatic",
+    "title": "The Fanatic",
+    "type": "movie",
+    "status": "towatch",
+    "year": 2019,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "score": null,
+    "synopsis": "A rabid film fan stalks his favorite action hero and destroys the star's life.",
+    "date": "2026-12-27",
+    "poster": "covers/the-fanatic.jpg",
+    "tmdbId": 509853,
+    "runtime": 89
   }
 ];
